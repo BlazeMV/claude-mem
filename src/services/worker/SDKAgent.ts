@@ -159,6 +159,10 @@ export class SDKAgent {
         spawnClaudeCodeProcess: createSdkSpawnFactory(session.sessionDbId),
         env: isolatedEnv,  // Use isolated credentials from ~/.claude-mem/.env, not process.env
         mcpServers: {},
+        // Required: without strictMcpConfig the SDK still inherits user-installed MCPs.
+        // Single-instance MCPs (e.g. Telegram bot polling) get kicked off the user's
+        // interactive session every time we spawn an observer.
+        strictMcpConfig: true,
       }
     });
 

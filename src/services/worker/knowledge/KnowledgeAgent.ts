@@ -81,6 +81,7 @@ export class KnowledgeAgent {
         pathToClaudeCodeExecutable: claudePath,
         env: isolatedEnv,
         mcpServers: {},
+        strictMcpConfig: true,
       }
     });
 
@@ -198,6 +199,7 @@ export class KnowledgeAgent {
         pathToClaudeCodeExecutable: claudePath,
         env: isolatedEnv,
         mcpServers: {},
+        strictMcpConfig: true,
       }
     });
 
